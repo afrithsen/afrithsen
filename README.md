@@ -1,16 +1,53 @@
-## Hi there 👋
+## Hi, I am Amanda Frithsen 👋
 
-<!--
-**afrithsen/afrithsen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **data analyst and scientist** with 20 years of experience as an educator who used data to improve student outcomes.
+Having recently completed my **M.S. in Data Science (4.0 GPA, Merrimack College)**, I bring together deep technical skills 
+and the communication strengths of a lifelong teacher—bridging complex analytics with clear, actionable insights.
 
-Here are some ideas to get you started:
+My academic foundation includes:
+- 🎓 **M.S. in Data Science** (Merrimack College)
+- 📘 **M.Ed. in Curriculum & Instruction** (Fitchburg State University)
+- 📐 **M.S. in Mathematics** (Salem State University)
+- 📊 **B.A. in Mathematics** (Saint Joseph’s College)
+This combination of advanced study in **data science, mathematics, and education** gives me both the technical depth to build
+robust models and the ability to explain them clearly to any audience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+ 
+### 📶 Currently focused on
+- Transitioning into a **data science and analytics career**
+- Building projects in **Python, R, SQL, Power BI, and Tableau**
+- Applying **machine learning pipelines** and **data vaisualization** to real-world probelms
+- Developing tools and dashboards to efficiently turn data into insight
+
+---
+
+### 💡 What Sets Me Apart
+My teaching background shaped a unique skill: the ability to **simplify complexity.**
+I can translate intricate models and staistical concepts into clear, compelling stories that help teams make confident decisions.
+During my **Product Development Analyst Internship at Novocure**, I have:
+- Designed and deployed automated KPI dashboards in Power BI
+- Conducted exploratory data analysis to inform product decisions
+- Collaborated cross-functionally to deliver reliable, actionable insights
+
+---
+ 
+### 🎯 Target roles:
+- **Data Scientist**
+- **Data Analyst**
+- **Research Analyst**
+- **Business Intelligence / Analytics Specialist**
+
+---
+
+### 🛠️ Core Skills:
+**Languages & Tools:** Python (pandas, seaborn, Matplotlib), R (tidymodels, ggplot2), SQL, BigQuery  
+**Visualization:** Tableau, Power BI  
+**Other Tools:** GitHub, Smartsheet, Pendo, Visual Studio, JupyterLab  
+**Certifications:** Kaggle (ML), Codecademy (Data Science: Analytics), LinkedIn Learning (Data Viz, BigQuery)
+
+---
+
+📫 **Let’s connect:**
+- [LinkedIn](https://www.linkedin.com/in/amanda-frithsen)
+- [Portfolio Website](https://afrithsen.github.io/Portfolio)
