@@ -1,8 +1,6 @@
 ## Hi, I am Amanda Frithsen
 
-I am a **data analyst and scientist** with 20 years of experience as an educator who used data to improve student outcomes.
-Having recently completed my **M.S. in Data Science (4.0 GPA, Merrimack College)**, I bring together deep technical skills 
-and the communication strengths of a lifelong teacher—bridging complex analytics with clear, actionable insights.
+Data Analyst with a strong foundation in mathematics, statistics, and analytics, bringing 20 years of experience applying data-driven insights to improve outcomes.  Naturally curious and motivated by complex problem-solving, with a collaborative approach to sharing insights and creating measurable impact.  Skilled in Python-based analytics and BI tools to build end-to-end analytical workflows, predictive models, and dashboards that inform data-driven decision-making.  Holds an M.S. in Mathematics (3.67 GPA) and an M.S. in Data Science (4.0 GPA), with hands-on experience as a Product Development Analyst Intern, applying machine learning, feature-driven analysis, and KPI development to real-world business challenges.
 
 My academic foundation includes:
 - **M.S. in Data Science** (Merrimack College)
